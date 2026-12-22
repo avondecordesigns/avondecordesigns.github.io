@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#124a5e">
+  <title>Avon Decor Designs | Aluminium Nameplates, Signs & Interiors</title>
+  <meta name="description" content="Avon Decor Designs supplies aluminium machinery nameplates, home and office name plates and signs, decor items, and interior design services. Call +91 98739 49456.">
+  <meta property="og:title" content="Avon Decor Designs">
+  <meta property="og:description" content="Aluminium machinery nameplates, signs, decor and home and office interiors.">
+  <meta property="og:image" content="https://areebkhan004.github.io/Avon-Decor-Designs/images%20(2).jpg">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&family=Cinzel:wght@700&family=Great+Vibes&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue:#124a5e; --blue-deep:#0b3443; --red:#c63b35;
+      --paper:#fff; --surface:#f3f5f5; --metal:#e3e7e8; --ink:#17272d;
+      --muted:#5b6b70; --line:#cbd4d6; --card:#fff; --shadow:0 16px 42px rgba(10,40,50,.09);
+      --header:rgba(18,74,94,.97);
+    }
+    [data-theme="dark"] {
+      --paper:#10191d; --surface:#172328; --metal:#202d32; --ink:#eef4f5;
+      --muted:#b1c0c4; --line:#35474d; --card:#1a282e; --shadow:0 16px 42px rgba(0,0,0,.24);
+      --header:rgba(11,52,67,.98);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:92px}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:Barlow,Arial,sans-serif;line-height:1.6}
+    h1,h2,h3,h4,.brand{font-family:"Barlow Semi Condensed",sans-serif;line-height:1.08;margin:0 0 .65em}
+    h1{font-size:clamp(2.7rem,6.2vw,5.8rem);letter-spacing:-.025em;max-width:850px}
+    h2{font-size:clamp(2.2rem,4.4vw,3.6rem);letter-spacing:-.02em}
+    h3{font-size:1.55rem}
+    p{margin:.3em 0 1em}
+    a{color:inherit}
+    img,svg{max-width:100%}
+    .wrap{width:min(1160px,calc(100% - 44px));margin-inline:auto}
+    .eyebrow{font-size:.76rem;font-weight:700;letter-spacing:.17em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+    .section{padding:92px 0}
+    .section-head{max-width:760px;margin-bottom:38px}
+    .section-head p{color:var(--muted);font-size:1.08rem;max-width:700px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;background:var(--red);color:white;text-decoration:none;border:1px solid var(--red);font-weight:700;letter-spacing:.02em;transition:.2s}
+    .btn:hover{background:#a92d29;transform:translateY(-2px)}
+    .btn-outline{background:transparent;border-color:rgba(255,255,255,.6)}
+    .btn-outline:hover{background:white;color:var(--blue)}
+    .site-header{position:sticky;top:0;z-index:20;background:var(--header);color:white;box-shadow:0 4px 18px rgba(0,0,0,.12)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-size:1.55rem;font-weight:800;letter-spacing:.01em;text-decoration:none;margin:0;white-space:nowrap}
+    .brand span{color:#ef746d}
+    .nav-links{display:flex;align-items:center;gap:clamp(12px,2vw,25px)}
+    .nav-links a{font-size:.91rem;font-weight:600;text-decoration:none;color:#f3f8f9;white-space:nowrap}
+    .nav-links a:hover{color:#ffaaa4}
+    .nav-tools{display:flex;gap:9px;align-items:center}
+    .icon-btn,.menu-btn{border:1px solid rgba(255,255,255,.35);background:transparent;color:white;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;font-size:1.1rem}
+    .menu-btn{display:none}
+    .hero{background:var(--blue);color:white;padding:84px 0 88px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.03fr .97fr;gap:50px;align-items:center}
+    .hero .eyebrow{color:#ff9b94}
+    .hero p{font-size:1.15rem;max-width:610px;color:#e0edf0;margin:24px 0 30px}
+    .hero-art{background:#0e3c4c;border:1px solid rgba(255,255,255,.18);padding:18px;box-shadow:0 24px 60px rgba(0,0,0,.2);transform:rotate(1deg)}
+    .hero-art svg{display:block;width:100%;height:auto}
+    .section-metal{background:var(--metal)}
+    .section-soft{background:var(--surface)}
+    .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .product-card{background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+    .photo-frame{height:205px;background:linear-gradient(135deg,#dce2e4,#f7f8f8);display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .photo-frame img{width:100%;height:100%;object-fit:contain;padding:8px}
+    .photo-frame .missing{padding:20px;text-align:center;color:#5e7076;font-size:.9rem}
+    .product-copy{padding:20px 19px 22px}
+    .product-copy h3{margin-bottom:8px}
+    .product-copy p{font-size:.95rem;color:var(--muted);margin:0}
+    .sample-row{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}
+    .sample{background:var(--card);border:1px solid var(--line);padding:17px;text-align:center}
+    .sample svg{width:100%;height:155px;display:block}
+    .sample h3{font-size:1.25rem;margin:12px 0 0}
+    .note{font-size:.85rem;color:var(--muted);border-left:3px solid var(--red);padding:10px 14px;margin-top:28px}
+    .interior-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+    .interior-art{background:var(--metal);padding:15px;border:1px solid var(--line)}
+    .interior-art svg{display:block;width:100%}
+    .interior-copy p{font-size:1.15rem;color:var(--muted);max-width:510px}
+    .about{background:var(--blue);color:white}
+    .about .section-head p{color:#d9e7ea}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+    .about-copy p{color:#e1ecee;font-size:1.07rem}
+    .facts{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(255,255,255,.22);border:1px solid rgba(255,255,255,.22)}
+    .fact{background:#104256;padding:17px 18px;min-width:0}
+    .fact small{display:block;color:#a9c4cb;text-transform:uppercase;letter-spacing:.1em;font-size:.68rem;font-weight:700;margin-bottom:4px}
+    .fact strong{font-size:1rem;overflow-wrap:anywhere}
+    .faq-list{max-width:900px;border-top:1px solid var(--line)}
+    details{border-bottom:1px solid var(--line);padding:19px 0}
+    summary{cursor:pointer;list-style:none;font-family:"Barlow Semi Condensed",sans-serif;font-weight:700;font-size:1.28rem;display:flex;justify-content:space-between;gap:18px}
+    summary::-webkit-details-marker{display:none}
+    summary:after{content:"+";color:var(--red);font-size:1.5rem;line-height:1}
+    details[open] summary:after{content:"−"}
+    details p{color:var(--muted);max-width:780px;margin:12px 0 0}
+    .contact{background:var(--surface)}
+    .contact-panel{background:var(--blue);color:white;padding:clamp(28px,5vw,58px);display:flex;align-items:center;justify-content:space-between;gap:30px}
+    .contact-panel p{color:#d9e7ea;margin:0}
+    .phone{font-family:"Barlow Semi Condensed",sans-serif;font-size:clamp(2rem,5vw,4rem);font-weight:700;line-height:1.1;text-decoration:none;display:inline-block;margin:12px 0}
+    .phone:hover{color:#ffaaa4}
+    footer{background:#0b3443;color:#e5eef0;padding:27px 0}
+    .footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}
+    footer a{color:white;text-decoration:none}
+    .footer-brand{font-family:"Barlow Semi Condensed",sans-serif;font-weight:800;font-size:1.25rem}
+    .small{font-size:.85rem;color:#b7cbd0}
+    @media(min-width:900px){.site-header{position:fixed;inset:0 0 auto}.site-header+.hero{margin-top:76px}}
+    @media(max-width:980px){.nav-links{gap:12px}.nav-links a{font-size:.82rem}.cards{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 32px,600px)}.section{padding:68px 0}
+      .nav{min-height:68px}.brand{font-size:1.35rem}.menu-btn{display:grid}
+      .nav-links{display:none;position:absolute;top:68px;left:0;right:0;background:#0b3443;padding:15px 22px 22px;grid-template-columns:repeat(2,1fr);gap:0}
+      .nav-links.open{display:grid}.nav-links a{padding:11px 4px;font-size:.98rem;border-bottom:1px solid rgba(255,255,255,.12)}
+      .hero{padding:58px 0 64px}.hero-grid,.interior-grid,.about-grid{grid-template-columns:1fr;gap:34px}
+      .hero-art{transform:none}.sample-row{grid-template-columns:1fr}.sample svg{height:135px}
+      .contact-panel{align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column}
+    }
+    @media(max-width:480px){.cards{grid-template-columns:1fr}.photo-frame{height:220px}.facts{grid-template-columns:1fr 1fr}.fact{padding:13px}.fact strong{font-size:.92rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  
+    .hero-art{transform:none;min-width:0}.hero-grid>*{min-width:0}.hero h1{font-size:clamp(2.6rem,5vw,4.6rem)}
+    .stage{position:relative;perspective:900px}.stage canvas{display:block;width:100%;height:auto;border-radius:10px;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s;filter:drop-shadow(0 16px 18px rgba(0,0,0,.4))}
+    .stage i{position:absolute;inset:0;border-radius:10px;pointer-events:none;mix-blend-mode:soft-light;background:radial-gradient(circle at var(--mx,25%) var(--my,10%),#fff,transparent 48%);transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s}
+    .ctl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}.ctl>div,.ctl>small{grid-column:1/-1}.ctl small{color:#bcd2d8}
+    .ctl label{font-size:.85rem;font-weight:600}.ctl input{display:block;width:100%;margin-top:4px;padding:11px;border:1px solid #6f909b;background:#fff;color:#17272d;font:500 1rem Barlow,sans-serif}
+    .opts,.acts{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.opts b{min-width:44px}
+    .chip{font:600 .9rem Barlow,sans-serif;padding:9px 13px;min-height:40px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer}
+    .chip[aria-pressed=true]{background:#fff;color:#124a5e;border-color:#fff}.room .chip[aria-pressed=true]{background:var(--blue);color:#fff}
+    .chip em{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:7px;vertical-align:-2px;border:1px solid #0004}
+    .dot{width:40px;height:40px;border-radius:50%;border:2px solid var(--line);cursor:pointer}.dot[aria-pressed=true]{outline:3px solid var(--red);outline-offset:2px}
+    button.btn{font-family:inherit;font-size:1rem;cursor:pointer}:focus-visible{outline:3px solid #ff9b94;outline-offset:2px}
+    .finder{display:grid;grid-template-columns:.8fr 1.2fr;gap:44px;align-items:center}.finder p{color:var(--muted)}
+    #quiz{background:var(--surface);border:1px solid var(--line);padding:26px;min-height:210px}#quiz .chip{font-size:1.05rem;padding:14px 18px}#quiz .chip:hover{background:var(--blue);color:#fff}
+    #quiz .bar{height:4px;background:var(--line);margin-bottom:20px}#quiz .bar i{display:block;height:100%;background:var(--red);transition:width .3s}#quiz .btn{margin-top:6px}
+    .product-card{position:relative}.photo-frame{cursor:zoom-in;border:0;padding:0;width:100%}.photo-frame img{transition:transform .35s}.product-card:hover .photo-frame img{transform:scale(1.06)}
+    .heart{position:absolute;top:9px;right:9px;width:42px;height:42px;border-radius:50%;border:0;background:#fff;color:#c63b35;font-size:1.35rem;line-height:1;cursor:pointer;box-shadow:0 2px 9px #0003}.heart[aria-pressed=true]{background:#c63b35;color:#fff}
+    .wa{position:fixed;right:18px;bottom:18px;z-index:19;background:#0b6b3c;color:#fff;border:0;border-radius:30px;padding:14px 20px;font:700 1rem Barlow,sans-serif;cursor:pointer;box-shadow:0 8px 24px #0005}
+    #lb{border:0;padding:0;width:min(760px,94vw);max-height:94vh;background:var(--card);color:var(--ink)}#lb::backdrop{background:rgba(5,20,27,.86)}
+    #lb img{display:block;width:100%;height:min(58vh,560px);object-fit:contain;background:#eef1f2}#lb .in{padding:20px}#lb h3{margin-bottom:4px}#lb .acts .btn{padding:12px 16px}#lb .x{position:absolute;right:8px;top:8px;background:#0b3443;color:#fff}
+    .room{display:grid;gap:12px;margin-top:14px}#night{opacity:0;transition:opacity .6s}#night.on{opacity:1}
+    @media(max-width:760px){.finder{grid-template-columns:1fr;gap:20px}.hero-art{padding:12px}footer{padding-bottom:88px}}
+    @media(max-width:480px){.ctl{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Avon Decor Designs home">AVON <span>DECOR</span> DESIGNS</a>
+    <nav class="nav-links" id="mainNav" aria-label="Main navigation">
+      <a href="#designer">Design yours</a><a href="#nameplates">Nameplates</a><a href="#signs">Signs</a><a href="#decor">Decor</a>
+      <a href="#interiors">Interiors</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="themeToggle" aria-label="Switch colour theme" title="Switch light or dark mode">◐</button>
+      <button class="menu-btn" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Identification · Signage · Spaces</div>
+      <h1>Nameplates for machines. Interiors and decor for rooms.</h1>
+      <p>Avon Decor Designs supplies durable aluminium nameplates for machinery, designs home and office interiors, and sells decor items.</p>
+      <div class="acts"><a class="btn" href="#designer">Design your nameplate</a><a class="btn btn-outline" href="#finder">Help me choose</a></div>
+    </div>
+    <div class="hero-art" id="designer">
+      <div class="stage"><canvas id="plate" width="1200" height="680" role="img" aria-label="Live preview of your nameplate"></canvas><i></i></div>
+      <div class="ctl">
+        <label>Name on the plate<input id="dName" maxlength="28" value="The Sharma Family" autocomplete="off"></label>
+        <label>Second line<input id="dSub" maxlength="38" value="B-204, Rose Avenue" autocomplete="off"></label>
+        <div class="opts" id="dFin" role="group" aria-label="Finish"></div>
+        <div class="opts" id="dFont" role="group" aria-label="Lettering"></div>
+        <div class="opts" id="dMot" role="group" aria-label="Motif"></div>
+        <div class="acts"><button class="btn" id="dSend">Send on WhatsApp</button><button class="btn btn-outline" id="dSave">Save image</button></div>
+        <small>Hindi works too. This is a preview; the finished plate may look different.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="finder"><div class="wrap finder"><div><h2>Find your plate in 3 taps</h2><p>Answer three quick questions and see a plate styled for you.</p></div><div id="quiz" aria-live="polite"></div></div></section>
+
+<section class="section section-metal" id="nameplates">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">01 / Machinery identification</div><h2>Aluminium nameplates for machinery</h2>
+      <p>Durable identification tags for OEM branding, serial numbers, electrical and load ratings, QR codes, and safety or earthing instructions.</p></div>
+    <div class="cards">
+      <article class="product-card"><div class="photo-frame"><img src="multicolor-anodized-aluminium-name-plate-500x500.webp" alt="Electric motor rating plate with voltage, frequency, power, speed, current and duty fields" loading="lazy"></div><div class="product-copy"><h3>Electric motor rating plate</h3><p>Voltage, frequency, power, speed, current and duty in a clear grid.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="aluminium-name-plate-500x500.webp" alt="Riveted vehicle identification plate showing VIN, year, engine, body style and paint code" loading="lazy"></div><div class="product-copy"><h3>Vehicle identification plate</h3><p>Riveted plate with VIN, year, engine, body style and paint code.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="terex-alum-big.jpg" alt="White equipment identification plate with blank metal panels for product number, model and date" loading="lazy"></div><div class="product-copy"><h3>Equipment identification plate</h3><p>White plate with blank metal panels for product number, model and date.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images.jpg" alt="Switchgear panel identification plate with manufacturing date, rating, job number and panel number spaces" loading="lazy"></div><div class="product-copy"><h3>Switchgear panel plate</h3><p>Spaces for manufacturing date, rating, job number and panel number.</p></div></article>
+    </div>
+    <div class="sample-row">
+      <article class="sample"><svg viewBox="0 0 300 160" role="img" aria-label="Sample aluminium QR code plate with four fixing holes"><rect x="10" y="10" width="280" height="140" rx="5" fill="#bfc9cc" stroke="#73858a"/><rect x="90" y="28" width="120" height="105" fill="#f8f9f9" stroke="#68797e"/><g fill="#172a30"><path d="M101 39h28v28h-28zM107 45v16h16V45zM171 39h28v28h-28zM177 45v16h16V45zM101 99h28v28h-28zM107 105v16h16v-16zM140 43h8v8h-8zM151 60h8v8h-8zM141 82h8v8h-8zM161 91h8v8h-8zM178 83h8v8h-8zM151 111h8v8h-8z"/></g><g fill="#66767b"><circle cx="24" cy="24" r="4"/><circle cx="276" cy="24" r="4"/><circle cx="24" cy="136" r="4"/><circle cx="276" cy="136" r="4"/></g></svg><h3>Sample · QR code plate</h3></article>
+      <article class="sample"><svg viewBox="0 0 300 160" role="img" aria-label="Sample safety instruction plate with warning triangle and safety text"><rect x="10" y="10" width="280" height="140" rx="5" fill="#c4cdd0" stroke="#73858a"/><rect x="25" y="25" width="250" height="110" fill="#f6f7f7" stroke="#697a7f"/><path d="M70 43L105 108H35z" fill="#e2b54d" stroke="#29383d" stroke-width="4"/><text x="70" y="93" font-size="38" font-weight="bold" text-anchor="middle" fill="#26373c">!</text><g fill="#27383e"><rect x="125" y="48" width="125" height="8"/><rect x="125" y="67" width="112" height="6"/><rect x="125" y="83" width="120" height="6"/><rect x="125" y="99" width="90" height="6"/></g><text x="150" y="123" font-size="9" fill="#27383e">SAMPLE SAFETY NOTICE</text></svg><h3>Sample · Safety instruction plate</h3></article>
+      <article class="sample"><svg viewBox="0 0 300 160" role="img" aria-label="Sample earthing plate with earth ground symbol"><rect x="10" y="10" width="280" height="140" rx="5" fill="#c4cdd0" stroke="#73858a"/><rect x="25" y="25" width="250" height="110" fill="#f7f8f8" stroke="#697a7f"/><g transform="translate(65 43)" stroke="#172c32" stroke-width="5" fill="none"><path d="M38 0v55M7 55h62M17 68h42M28 81h20"/></g><g fill="#25383e"><rect x="155" y="49" width="91" height="8"/><rect x="155" y="70" width="91" height="6"/><rect x="155" y="87" width="74" height="6"/></g><text x="155" y="115" font-size="10" fill="#27383e">EARTH / GROUND</text></svg><h3>Sample · Earthing plate</h3></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="signs">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">02 / Homes & workplaces</div><h2>Name plates and signs for homes and offices</h2><p>Personalised name plates and practical signage, with finishes and formats to suit the entrance or room.</p></div>
+    <div class="cards">
+      <article class="product-card"><div class="photo-frame"><img src="images%20(6).jpg" alt="House name plate with brushed metal finish, flower motif and script lettering" loading="lazy"></div><div class="product-copy"><h3>House name plate</h3><p>Brushed metal finish, flower motif and script lettering.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(5).jpg" alt="Company entrance plate in English and Hindi with ruled sections" loading="lazy"></div><div class="product-copy"><h3>Company entrance plate</h3><p>English and Hindi, with clearly ruled sections.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(4).jpg" alt="Matching washroom and office door signs with bold black lettering" loading="lazy"></div><div class="product-copy"><h3>Washroom and office door signs</h3><p>A matching set with bold black lettering.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(3).jpg" alt="Slide-in door name plate with a changeable insert in a metal holder" loading="lazy"></div><div class="product-copy"><h3>Slide-in door name plate</h3><p>Changeable plate in a metal holder.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(2).jpg" alt="Dark flat and room number plates with raised gold-tone numbers" loading="lazy"></div><div class="product-copy"><h3>Flat and room number plates</h3><p>Dark plates with raised gold-tone numbers.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(1).jpg" alt="Executive door name plate in gold-tone finish on a black backing" loading="lazy"></div><div class="product-copy"><h3>Executive door name plate</h3><p>Gold-tone plate mounted on a black backing.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="77knyy9pgv8skzj-dryosse567-250.avif" alt="Om leaf house plate: Red panel with a raised green leaf and Om, in a metal frame." loading="lazy"></div><div class="product-copy"><h3>Om leaf house plate</h3><p>Red panel with a raised green leaf and Om, in a metal frame.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="wm8to1pfroify97-mxd4fm7we6-250.avif" alt="Villa name plate: Bold black lettering, red motifs and an ornamental border." loading="lazy"></div><div class="product-copy"><h3>Villa name plate</h3><p>Bold black lettering, red motifs and an ornamental border.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="dsiypesfump7ezx-tsvr1dutlu-250.avif" alt="Hindi family name plate: Hindi lettering with a red devotional motif and blue corners." loading="lazy"></div><div class="product-copy"><h3>Hindi family name plate</h3><p>Hindi lettering with a red devotional motif and blue corners.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="ljbprqbxghw53al-98sqa7jv8j-250.avif" alt="Glass-mounted gate plate: Warm-tone metal on a glass backing, held by round studs." loading="lazy"></div><div class="product-copy"><h3>Glass-mounted gate plate</h3><p>Warm-tone metal on a glass backing, held by round studs.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="t7wtel4ba04iz6z-wqenn1dcoq-250.avif" alt="Script house plate: Green and maroon script lettering with corner ornaments." loading="lazy"></div><div class="product-copy"><h3>Script house plate</h3><p>Green and maroon script lettering with corner ornaments.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="y3naqsic0a090qu-l6vnj0vr3k-250.avif" alt="Classic family name plate: Large black lettering on plain brushed metal." loading="lazy"></div><div class="product-copy"><h3>Classic family name plate</h3><p>Large black lettering on plain brushed metal.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="19rgdi1nzjv3oxy-8f2jsuwjmq-250.avif" alt="Company name board: Wide brushed-metal board with engraved-style lettering." loading="lazy"></div><div class="product-copy"><h3>Company name board</h3><p>Wide brushed-metal board with engraved-style lettering.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="5yomdgfld90ydb9-h9f3c0xv1g-250.avif" alt="Factory information board: Company name, products and contact details on one board." loading="lazy"></div><div class="product-copy"><h3>Factory information board</h3><p>Company name, products and contact details on one board.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="decor">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">03 / Decorative pieces</div><h2>Decor items</h2><p>Decorative accents in reflective metal finishes, sculptural forms and nature-inspired details.</p></div>
+    <div class="cards">
+      <article class="product-card"><div class="photo-frame"><img src="il_600x600.8577024625_jnu6.webp" alt="Large and small pair of curved mirror-finish vases with tapered sides" loading="lazy"></div><div class="product-copy"><h3>Curved mirror-finish vases</h3><p>Large and small pair with tapered sides.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="il_600x600.6249819062_tlqz.webp" alt="Polished decorative bowl with a rippled wavy rim for fruit or a centrepiece" loading="lazy"></div><div class="product-copy"><h3>Wavy-edge bowl</h3><p>Polished, with a rippled rim, for fruit or as a centrepiece.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(12).jpg" alt="Two tall sculptural twist vases in a mirror-finish metal" loading="lazy"></div><div class="product-copy"><h3>Sculptural twist vases</h3><p>Two tall mirror-finish forms.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(11).jpg" alt="Decorative vase with sharp folded planes, suitable for dried stems" loading="lazy"></div><div class="product-copy"><h3>Faceted vase</h3><p>Sharp folded planes; suits dried stems.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(10).jpg" alt="Textured silver-tone ginkgo leaf vase on a dark branch base" loading="lazy"></div><div class="product-copy"><h3>Ginkgo leaf vase</h3><p>Textured silver-tone vase on a dark branch base.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(9).jpg" alt="Polished vase in a branch stand with two gold-tone birds" loading="lazy"></div><div class="product-copy"><h3>Bird and blossom vase</h3><p>Polished vase in a branch stand with two gold-tone birds.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(8).jpg" alt="Mirror-finish cylinder vase with a pine branch and gold-tone cones" loading="lazy"></div><div class="product-copy"><h3>Pine cone vase</h3><p>Mirror-finish cylinder with a pine branch and gold-tone cones.</p></div></article>
+      <article class="product-card"><div class="photo-frame"><img src="images%20(7).jpg" alt="Slim tapered vase with a silver-tone flowering branch" loading="lazy"></div><div class="product-copy"><h3>Blossom branch vase</h3><p>Slim tapered vase with a silver-tone flowering branch.</p></div></article>
+    </div>
+    <p class="note">Photos across this site show styles and types of product. Brand and company names in them belong to their owners and do not indicate a connection with Avon Decor Designs.</p>
+  </div>
+</section>
+
+<section class="section" id="interiors">
+  <div class="wrap interior-grid">
+    <div class="interior-art">
+      <svg viewBox="0 0 620 430" role="img" aria-labelledby="roomTitle roomDesc">
+        <title id="roomTitle">Illustration of a planned living room interior</title><desc id="roomDesc">A modern living room with a wide window, sofa, floor lamp, coffee table and rug.</desc>
+        <rect width="620" height="430" fill="#e9eeee"/><rect x="0" y="0" width="620" height="310" style="fill:var(--wall,#d9e3e4)"/><rect x="0" y="310" width="620" height="120" fill="#b9c8c9"/>
+        <rect x="52" y="45" width="235" height="155" fill="#f5f8f8" stroke="#667d83" stroke-width="9"/><path d="M169 49V196M57 122H282" stroke="#7e979c" stroke-width="6"/><rect x="62" y="55" width="98" height="62" fill="#a9c7d0"/><rect x="178" y="55" width="99" height="62" fill="#a9c7d0"/><rect x="62" y="128" width="98" height="62" fill="#bed5d8"/><rect x="178" y="128" width="99" height="62" fill="#bed5d8"/>
+        <path d="M405 58h12v212h-12z" fill="#344d54"/><path d="M370 65q41-45 82 0l-8 18h-66z" fill="#c75a50"/><path d="M376 82h69" stroke="#a33c36" stroke-width="3"/>
+        <ellipse cx="302" cy="365" rx="245" ry="43" fill="#9caeb0"/><ellipse cx="302" cy="356" rx="235" ry="38" fill="#d1d9d8" stroke="#87999d" stroke-width="3"/>
+        <rect x="145" y="235" width="310" height="110" rx="22" style="fill:color-mix(in srgb,var(--sofa,#5e8790) 78%,#000)"/><rect x="165" y="211" width="270" height="80" rx="20" style="fill:var(--sofa,#5e8790)"/><rect x="183" y="221" width="105" height="67" rx="13" style="fill:color-mix(in srgb,var(--sofa,#5e8790) 86%,#fff)"/><rect x="301" y="221" width="115" height="67" rx="13" style="fill:color-mix(in srgb,var(--sofa,#5e8790) 86%,#fff)"/><rect x="154" y="327" width="18" height="35" fill="#394d52"/><rect x="428" y="327" width="18" height="35" fill="#394d52"/>
+        <rect x="265" y="315" width="100" height="10" rx="3" fill="#8c5e42"/><path d="M276 325v28m78-28v28" stroke="#6b4938" stroke-width="7"/>
+        <path d="M512 185v155" stroke="#52676c" stroke-width="7"/><path d="M482 186q30-62 60 0z" fill="#d6b76e"/><circle cx="512" cy="185" r="5" fill="#f7e4ae"/>
+        <rect x="40" y="213" width="70" height="16" rx="4" fill="#8d9fa2"/><path d="M52 213v-55h45v55" fill="#66828a"/><circle cx="74" cy="148" r="23" fill="#6d8c7a"/>
+        <path d="M0 310H620" stroke="#9aabad" stroke-width="3"/>
+      <g id="night"><rect width="620" height="430" fill="#0a1730" opacity=".62"/><circle cx="411" cy="95" r="190" fill="url(#glow)"/><path d="M370 65q41-45 82 0l-8 18h-66z" fill="#ffdf9a"/></g><defs><radialGradient id="glow"><stop stop-color="#ffd98a" stop-opacity=".75"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient></defs>
+      </svg>
+      <div class="room"><div class="opts" id="rWall" role="group" aria-label="Wall colour"><b>Wall</b></div><div class="opts" id="rSofa" role="group" aria-label="Sofa colour"><b>Sofa</b></div><button class="chip" id="rNight" aria-pressed="false">Turn on the evening lamp</button></div>
+    </div>
+    <div class="interior-copy"><div class="eyebrow">04 / Spaces</div><h2>Home and office interiors</h2><p>Layout, colours, furniture and lighting planned together, for rooms people live in and offices people work in. Try the wall and sofa colours in the picture.</p><a class="btn" href="#contact">Discuss an interiors project <span aria-hidden="true">→</span></a></div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">05 / About Avon Decor Designs</div><h2>One business for the plate on the machine and the look of the room</h2></div>
+    <div class="about-grid">
+      <div class="about-copy">
+        <p>Avon Decor Designs works across two connected areas: nameplates for manufacturers and workshops; and interiors, name plates, door signs and decor for homes and offices.</p>
+        <p>Operating as a trader and retailer, the business is also active in manufacturing, retail and services. Get in touch to discuss a machinery identification plate, a sign, a decor item or an interior space.</p>
+      </div>
+      <div class="facts" aria-label="Business details">
+        <div class="fact"><small>Business name</small><strong>Avon Decor Designs</strong></div>
+        <div class="fact"><small>CEO</small><strong>F Khan</strong></div>
+        <div class="fact"><small>Nature of business</small><strong>Trader and retailer</strong></div>
+        <div class="fact"><small>Business activities</small><strong>Manufacturing, retail and services</strong></div>
+        <div class="fact"><small>Legal status</small><strong>Proprietorship</strong></div>
+        <div class="fact"><small>GST registered</small><strong>Since 2022</strong></div>
+        <div class="fact"><small>GST number</small><strong>09ADPPK1128F1ZL</strong></div>
+        <div class="fact"><small>Phone</small><strong><a href="tel:+919873949456">+91 98739 49456</a></strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">06 / Helpful information</div><h2>Frequently asked questions</h2></div>
+    <div class="faq-list">
+      <details><summary>What is an aluminium nameplate used for?</summary><p>It identifies machinery, equipment or components. It can display a brand, model, serial number, electrical or load ratings, QR code and safety information.</p></details>
+      <details><summary>Why choose aluminium?</summary><p>Aluminium is lightweight, practical to work with and suitable for many identification and signage applications. The right grade, finish and marking method depend on the environment and use.</p></details>
+      <details><summary>How is a nameplate fixed to a machine?</summary><p>Depending on the machine surface and application, a plate can be fixed with rivets, screws or an appropriate industrial adhesive.</p></details>
+      <details><summary>What should I send when asking for nameplates?</summary><p>Share the required size, quantity, logo, text and ratings, fixing method, and any serial numbers or QR codes. A reference photo or drawing can also help explain the requirement.</p></details>
+      <details><summary>What should I send for an interiors enquiry?</summary><p>Share the type of space, location, approximate size, photos and the changes you want to make. This helps explain the scope of the project.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="contact">
+  <div class="wrap">
+    <div class="contact-panel">
+      <div><div class="eyebrow">07 / Get in touch</div><h2>Have a plate, sign or space in mind?</h2><p>Speak with Avon Decor Designs about your requirement.</p><a class="phone" href="tel:+919873949456" aria-label="Call Avon Decor Designs at plus 91 98739 49456">+91 98739 49456</a><p>Contact person: <strong>F Khan, CEO</strong></p></div>
+      <a class="btn btn-outline" href="tel:+919873949456">Call Avon Decor Designs <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+</main>
+<button class="wa" id="wa">WhatsApp us</button>
+<dialog id="lb" aria-label="Photo viewer"><button class="chip x" data-a="x" aria-label="Close">✕</button><img alt=""><div class="in"><h3></h3><p></p><div class="acts"><button class="btn" data-a="ask">Ask about this</button><button class="chip" data-a="-1">Previous</button><button class="chip" data-a="1">Next</button></div></div></dialog>
+
+<footer><div class="wrap footer-inner"><div><div class="footer-brand">AVON DECOR DESIGNS</div><div class="small">Aluminium nameplates · Signs · Decor · Interiors</div></div><div><a href="tel:+919873949456">+91 98739 49456</a><div class="small">© <span id="year"></span> Avon Decor Designs</div></div></div></footer>
+
+<script>
+  const root = document.documentElement;
+  const themeButton = document.getElementById('themeToggle');
+  const savedTheme = localStorage.getItem('avon-theme');
+  if (savedTheme === 'dark') root.setAttribute('data-theme', 'dark');
+  themeButton.addEventListener('click', () => {
+    const dark = root.getAttribute('data-theme') !== 'dark';
+    if (dark) root.setAttribute('data-theme', 'dark');
+    else root.removeAttribute('data-theme');
+    localStorage.setItem('avon-theme', dark ? 'dark' : 'light');
+    themeButton.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  });
+  const menuButton = document.getElementById('menuToggle');
+  const nav = document.getElementById('mainNav');
+  menuButton.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    menuButton.setAttribute('aria-expanded', String(open));
+    menuButton.textContent = open ? '✕' : '☰';
+  });
+  nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+    nav.classList.remove('open');
+    menuButton.setAttribute('aria-expanded', 'false');
+    menuButton.textContent = '☰';
+  }));
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const $=id=>document.getElementById(id), WA=t=>window.open('https://wa.me/919873949456?text='+encodeURIComponent(t),'_blank','noopener');
+  const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  // Nameplate designer
+  const FIN={Silver:['#f4f6f6','#aab4b8','#e6eaeb','#8f9ca1','#1b2529'],Gold:['#f8e6ae','#c79a42','#f1d891','#a87a2a','#2c1d08'],Black:['#3a3d40','#15171a','#2b2e31','#0c0d0f','#e8c677'],Blue:['#2d56b0','#16367f','#2a50a5','#0f2861','#f1f5fa'],Red:['#e2402f','#b3201a','#d93626','#8f1512','#fff6e8']};
+  const FNT={Modern:'700 S "Barlow Semi Condensed"',Classic:'700 S Cinzel',Script:'400 S "Great Vibes"',Hindi:'400 S "Tiro Devanagari Hindi"'};
+  const D={fin:'Silver',font:'Classic',mot:'Flower'}, cv=$('plate'), c=cv.getContext('2d');
+  function draw(){
+    const W=1200,H=680,f=FIN[D.fin],ink=f[4],font=s=>FNT[D.font].replace('S',s+'px')+',"Tiro Devanagari Hindi",serif';
+    c.clearRect(0,0,W,H);c.save();c.beginPath();c.roundRect(0,0,W,H,22);c.clip();
+    const g=c.createLinearGradient(0,0,W,H);[0,.38,.66,1].forEach((p,i)=>g.addColorStop(p,f[i]));c.fillStyle=g;c.fillRect(0,0,W,H);
+    let s=7;const r=()=>(s=s*16807%2147483647)/2147483647;
+    if(D.fin!=='Red')for(let i=0;i<900;i++){c.fillStyle=(r()>.5?'rgba(255,255,255,':'rgba(0,0,0,')+r()*.09+')';c.fillRect(r()*W-300,r()*H,300+r()*900,1.4)}
+    c.restore();c.strokeStyle=c.fillStyle=ink;
+    c.lineWidth=5;c.strokeRect(58,58,W-116,H-116);c.lineWidth=2;c.strokeRect(72,72,W-144,H-144);
+    [[30,30],[W-30,30],[30,H-30],[W-30,H-30]].forEach(([x,y])=>{const q=c.createRadialGradient(x-4,y-5,1,x,y,15);q.addColorStop(0,'#fff');q.addColorStop(1,'#6c777b');c.fillStyle=q;c.beginPath();c.arc(x,y,14,0,7);c.fill()});
+    c.fillStyle=ink;c.textAlign='center';c.textBaseline='middle';
+    const m=D.mot!=='None',y=m?365:300;
+    if(D.mot==='Om'){c.font='400 150px "Tiro Devanagari Hindi",serif';c.fillText('ॐ',600,185)}
+    if(D.mot==='Flower'){for(let i=0;i<8;i++){c.save();c.translate(600,175);c.rotate(i*Math.PI/4);c.beginPath();c.ellipse(0,-38,13,27,0,0,7);c.fill();c.restore()}c.beginPath();c.arc(600,175,9,0,7);c.fill();c.fillRect(330,174,180,3);c.fillRect(690,174,180,3)}
+    const fit=(t,z,yy)=>{c.font=font(z);while(z>24&&c.measureText(t).width>990)c.font=font(z-=4);c.fillText(t,600,yy)};
+    fit($('dName').value||'Your name',D.font==='Script'?170:135,y);fit($('dSub').value,D.font==='Script'?78:58,y+145);
+  }
+  const syncs=[];
+  function chips(id,keys,k,sw){const b=keys.map(v=>{const e=document.createElement('button');e.className='chip';e.innerHTML=(sw?'<em style="background:'+FIN[v][1]+'"></em>':'')+v;e.onclick=()=>{D[k]=v;sync()};$(id).append(e);return[e,v]});syncs.push(()=>b.forEach(([e,v])=>e.setAttribute('aria-pressed',D[k]===v)))}
+  function sync(){syncs.forEach(f=>f());draw()}
+  chips('dFin',Object.keys(FIN),'fin',1);chips('dFont',Object.keys(FNT),'font');chips('dMot',['Flower','Om','None'],'mot');
+  $('dName').oninput=$('dSub').oninput=draw;sync();
+  Promise.all(Object.values(FNT).map(f=>document.fonts.load(f.replace('S','40px'),'Aॐ'))).then(draw,draw);
+  $('dSend').onclick=()=>WA('Hello Avon Decor Designs, I designed a nameplate on your website.\nName: '+$('dName').value+'\nSecond line: '+$('dSub').value+'\nFinish: '+D.fin+'\nLettering: '+D.font+'\nMotif: '+D.mot+'\nPlease share the price and sizes.');
+  $('dSave').onclick=()=>cv.toBlob(b=>{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='my-nameplate.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),9e3)});
+  const st=document.querySelector('.stage'),sv=(k,v)=>st.style.setProperty(k,v);
+  if(!calm){st.onpointermove=e=>{const r=st.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;sv('--ry',(x-.5)*16+'deg');sv('--rx',(.5-y)*12+'deg');sv('--mx',x*100+'%');sv('--my',y*100+'%')};st.onpointerleave=()=>{sv('--rx','0deg');sv('--ry','0deg')}}
+  // Three-tap finder
+  const Q=[['Where will it go?',{'My home':{sub:'B-204, Rose Avenue',name:'The Sharma Family',mot:'Flower'},'My office':{sub:'Managing Director',name:'Your Name',mot:'None'},'A shop or factory':{sub:'Since 2022',name:'Your Company',mot:'None'}}],['Which look do you like?',{'Bright silver':{fin:'Silver'},'Warm gold':{fin:'Gold'},'Dark and modern':{fin:'Black'},'Bold colour':{fin:'Red'}}],['Which lettering?',{'Clean':{font:'Modern'},'Classic':{font:'Classic'},'Handwritten':{font:'Script'},'Hindi':{font:'Hindi'}}]];
+  let step=0,pick={};
+  function quiz(){const q=$('quiz');q.innerHTML='<div class="bar"><i style="width:'+step/3*100+'%"></i></div>';
+    const h=document.createElement('h3'),o=document.createElement('div');o.className='opts';q.append(h,o);
+    const add=(t,fn,k)=>{const b=document.createElement('button');b.className=k||'chip';b.textContent=t;b.onclick=fn;o.append(b)};
+    if(step<3){h.textContent=Q[step][0];for(const k in Q[step][1])add(k,()=>{Object.assign(pick,Q[step][1][k]);step++;quiz()});return}
+    const p={...pick};if(p.font==='Hindi'){p.name={Flower:'शर्मा परिवार'}[p.mot]||'आपका नाम';if(p.mot==='Flower')p.mot='Om'}
+    h.textContent='Your match: '+p.fin.toLowerCase()+' finish with '+p.font+' lettering';
+    add('See it and add your name',()=>{D.fin=p.fin;D.font=p.font;D.mot=p.mot;$('dName').value=p.name;$('dSub').value=p.sub;sync();$('designer').scrollIntoView({block:'center'});$('dName').focus({preventScroll:true});$('dName').select()},'btn');
+    add('Start again',()=>{step=0;pick={};quiz()})}
+  quiz();
+  // Photo viewer and saved list
+  const P=[...document.querySelectorAll('.product-card')].map(e=>({e,img:e.querySelector('img'),t:e.querySelector('h3').textContent,d:e.querySelector('.product-copy p').textContent}));
+  let saved=[],cur=0;try{saved=JSON.parse(localStorage.getItem('avon-saved'))||[]}catch(e){}
+  const lb=$('lb'),show=i=>{cur=(i+P.length)%P.length;const p=P[cur],m=lb.querySelector('img');m.src=p.img.src;m.alt=p.img.alt;lb.querySelector('h3').textContent=p.t;lb.querySelector('p').textContent=p.d;if(!lb.open)lb.showModal()};
+  const waText=()=>{$('wa').textContent=saved.length?'Send '+saved.length+' saved on WhatsApp':'WhatsApp us'};
+  P.forEach((p,i)=>{const f=p.e.querySelector('.photo-frame');f.tabIndex=0;f.setAttribute('role','button');f.setAttribute('aria-label','View '+p.t);f.onclick=()=>show(i);f.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();show(i)}};
+    const b=document.createElement('button');b.className='heart';b.setAttribute('aria-label','Save '+p.t);const s=()=>{const on=saved.includes(p.t);b.textContent=on?'♥':'♡';b.setAttribute('aria-pressed',on)};
+    b.onclick=()=>{saved=saved.includes(p.t)?saved.filter(x=>x!==p.t):[...saved,p.t];try{localStorage.setItem('avon-saved',JSON.stringify(saved))}catch(e){}s();waText()};s();p.e.append(b)});
+  waText();
+  $('wa').onclick=()=>WA(saved.length?'Hello Avon Decor Designs, I like these from your website:\n- '+saved.join('\n- ')+'\nPlease share prices.':'Hello Avon Decor Designs, I have a question.');
+  lb.onclick=e=>{const a=e.target.dataset.a;if(e.target===lb||a==='x')lb.close();else if(a==='ask')WA('Hello Avon Decor Designs, please share details of: '+P[cur].t);else if(a)show(cur+ +a)};
+  lb.onkeydown=e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)};
+  let tx=0;lb.ontouchstart=e=>tx=e.touches[0].clientX;lb.ontouchend=e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50)show(cur+(d<0?1:-1))};
+  // Room colours
+  const room=document.querySelector('.interior-art');
+  [['rWall','--wall',{Mist:'#d9e3e4',Sand:'#ead9bd',Sage:'#b9c9b0',Terracotta:'#d59a7c'}],['rSofa','--sofa',{Teal:'#5e8790',Mustard:'#cf9b35',Rust:'#b0533a',Charcoal:'#535a60'}]].forEach(([id,v,o])=>Object.keys(o).forEach((k,i)=>{const b=document.createElement('button');b.className='dot';b.style.background=o[k];b.title=k;b.setAttribute('aria-label',k);b.setAttribute('aria-pressed',!i);b.onclick=()=>{room.style.setProperty(v,o[k]);$(id).querySelectorAll('.dot').forEach(x=>x.setAttribute('aria-pressed',x===b))};$(id).append(b)}));
+  $('rNight').onclick=e=>{const on=$('night').classList.toggle('on');e.target.setAttribute('aria-pressed',on);e.target.textContent=on?'Back to daylight':'Turn on the evening lamp'};
+</script>
+</body>
+</html>
